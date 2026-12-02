@@ -66,7 +66,6 @@ if ("IntersectionObserver" in window && !prefersReducedMotion) {
     targets.forEach((el) => el.classList.add("is-visible"));
 }
 const preloader = document.getElementById("preloader");
-const PRELOADER_DELAY_MS = 3500; 
 
 if (preloader) {
     setTimeout(() => {
@@ -74,6 +73,7 @@ if (preloader) {
         setTimeout(() => {
             preloader.remove();
         }, 550);
-    }, PRELOADER_DELAY_MS);
+    }, 3500);
+}
 }
 
