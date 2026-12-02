@@ -1,20 +1,24 @@
-document.addEventListener('mousemove', (e) => {
-    const elements = document.querySelectorAll('.floating-element');
-    
-    const x = (window.innerWidth / 2 - e.pageX) / 50;
-    const y = (window.innerHeight / 2 - e.pageY) / 50;
 
-    elements.forEach((el, index) => {
-        const speed = index === 0 ? 1 : index === 1 ? -1.5 : 2;
-        el.style.transform = `translate(${x * speed}px, ${y * speed}px)`;
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function () {
+    navLinks.classList.toggle("active");
+
+    const isOpen = navLinks.classList.contains("active");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+const navigationLinks = document.querySelectorAll(".nav-links a");
+
+navigationLinks.forEach(function (link) {
+    link.addEventListener("click", function () {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
     });
 });
-window.addEventListener("load", function() {
-  const loader = document.getElementById("loader-wrapper");
-  setTimeout(() => {
-    loader.classList.add("fade-out");
-    setTimeout(() => {
-        loader.style.display = "none";
-    }, 800);
-  }, 1500); 
-});
+
+const year = document.getElementById("year");
+year.textContent = new Date().getFullYear();
