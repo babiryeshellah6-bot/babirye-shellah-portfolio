@@ -22,3 +22,46 @@ navigationLinks.forEach(function (link) {
 
 const year = document.getElementById("year");
 year.textContent = new Date().getFullYear();
+
+const starContainer = document.getElementById("star-container");
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if (starContainer && !prefersReducedMotion) {
+    const starCount = window.innerWidth < 768 ? 22 : 40;
+
+    for (let i = 0; i < starCount; i++) {
+        const star = document.createElement("span");
+        star.classList.add("star");
+
+        const size = (Math.random() * 3 + 1.5).toFixed(1);
+        star.style.width = `${size}px`;
+        star.style.height = `${size}px`;
+        star.style.top = `${(Math.random() * 100).toFixed(2)}%`;
+        star.style.left = `${(Math.random() * 100).toFixed(2)}%`;
+        star.style.setProperty("--twinkle-duration", `${(Math.random() * 3 + 2.5).toFixed(1)}s`);
+        star.style.setProperty("--twinkle-delay", `${(Math.random() * 4).toFixed(1)}s`);
+
+        starContainer.appendChild(star);
+    }
+}
+
+const targets = document.querySelectorAll(".section, .project-card, .skill-card");
+targets.forEach((el) => el.classList.add("reveal-on-scroll"));
+
+if ("IntersectionObserver" in window && !prefersReducedMotion) {
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("is-visible");
+                    observer.unobserve(entry.target);
+                }
+            });
+        },
+        { threshold: 0.12 }
+    );
+
+    targets.forEach((el) => observer.observe(el));
+} else {
+    targets.forEach((el) => el.classList.add("is-visible"));
+}
