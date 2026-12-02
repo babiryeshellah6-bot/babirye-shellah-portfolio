@@ -3,51 +3,107 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Babirye Shellah | About</title>
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+    <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="floating-element bow-1">🎀</div>
-    <div class="floating-element heart-1">💜</div>
-    <div class="floating-element sparkle-1">✨</div>
-
-    <nav class="navbar">
-        <div class="logo">Shellah.</div>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
+    <nav>
+        <div class="nav-container">
+            <h1 class="logo">Shellah.develops</h1>
+            <div class="nav-links">
+                <a href="#about">About Me</a>
+                <a href="#projects">Projects</a>
+            </div>
+        </div>
     </nav>
 
-    <main>
-        <section class="about-section">
-            <h2>About Me</h2>
-            <div class="about-container">
-                <div class="about-card">
-                    <h3>Who I am</h3>
-                    <p>I am a computer science student with a goal-oriented mindset. I enjoy solving problems, delivering working solutions, and collaborating with others to build things that matter. I am also a web developer focused on clean and functional designs.</p>
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-image">
+                <img src="main-image.jpg" alt="Developer Illustration">
+            </div>
+            <div class="hero-text">
+                <h2>Hi, I'm babirye shellah</h2>
+                <p>I  am a computer science student at university of nairobi. I'm an aspiring web developer currently learning html,css,and javascript. I love building websites and am open to learning and working on my skills. </p>
+                <a href="#projects" class="btn-primary">View Projects</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="profile-image">
+                    <img src="profile.jpeg" alt="Profile Photo">
                 </div>
-                <div class="about-card">
-                    <h3>What I like</h3>
-                    <p>I love creating clean, aesthetic web designs with soft colors. When I'm not coding, I enjoy exploring new tech trends, listening to music, and continuously learning new things to improve my skills.</p>
+                <div class="about-text">
+                    <p>I'm babirye shellah. I am a passionate developer studying at university of nairobi . .</p>
+                    <p>I'm eager to learning and collaborating with anyone to gain more skills.</p>
                 </div>
             </div>
-        </section>
-    </main>
+            
+            <div class="skills-section">
+                <h3>My Skills</h3>
+                <div class="skills-list">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+            
+
+                <div class="project-card">
+                    <img src="project1.jpg" alt="Project 1" class="project-img">
+                    <div class="project-info">
+                        <h3>my portfolio.</h3>
+                        <p>a personal multi-page website showcasing my background interests and web development skills.</p>
+                        <div class="tags">
+                            <span>css</span>
+                            <span>html</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://babiryeshellah6-bot.github.io/babirye-shellah-portfolio/" class="link-text">View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="project2.jpg" alt="Project 2" class="project-img">
+                    <div class="project-info">
+                        <h3>the little taco shop</h3
+                        <div class="tags">
+                            <span>html</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/babiryeshellah6-bot/taco-shop-project" class="link-text">View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
 
     <footer>
-        <p>Built with 💜 by Babirye Shellah © 2026</p>
-        <div class="socials">
-            <a href="https://github.com/babiryeshellah6-bot" target="_blank">GitHub</a>
-            <a href="https://instagram.com/babirye.shellah" target="_blank">Instagram</a>
-            <a href="mailto:babiryeshellah6@gmail.com">Email</a>
+        <div class="container">
+            <h2>Let's Connect</h2>
+            <div class="footer-links">
+                <a href="mailto:babiryeshellah6@gmail.com" class="btn-primary">Email Me</a>
+                <a href="https://instagram.com/babiryse.shellah" target="_blank" class="btn-primary">Instagram</a>
+            </div>
+            <p class="copyright">© 2024 MyName. All rights reserved.</p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
 </body>
 </html>
