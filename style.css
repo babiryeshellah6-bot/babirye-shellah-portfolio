@@ -747,3 +747,76 @@ main {
     box-shadow: 0 15px 35px rgba(60, 40, 75, 0.10);
 }
   
+#star-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+header .navbar {
+    position: relative;
+    z-index: 2;
+}
+
+.star {
+    position: absolute;
+    border-radius: 50%;
+    background: currentColor;
+    opacity: 0.35;
+    animation: starTwinkle var(--twinkle-duration, 3.5s) ease-in-out var(--twinkle-delay, 0s) infinite alternate;
+    will-change: transform, opacity;
+}
+
+
+.floating-star {
+    animation: gentleFloat 4.5s ease-in-out infinite;
+    will-change: transform;
+}
+
+
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes starTwinkle {
+    0% {
+        opacity: 0.15;
+        transform: scale(0.85);
+    }
+    100% {
+        opacity: 0.75;
+        transform: scale(1.2);
+    }
+}
+
+@keyframes gentleFloat {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-8px) rotate(12deg);
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    .star,
+    .floating-star {
+        animation: none;
+    }
+
+    .reveal-on-scroll {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
