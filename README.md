@@ -37,17 +37,7 @@ Here is a showcase of my work, including my ongoing portfolio and coursework pro
 *   📱 **Responsive Layouts:** Designing sites that look great on desktop, tablet, and mobile.
 *   🎨 **Modern Styling:** Using CSS Grid, Flexbox, and animations to create engaging interfaces.
 *   🧭 **User-Friendly Navigation:** Clean, multi-page layouts with shared headers and footers.
-*   🧹 **Clean Code:** Writing semantic HTML and well-organized CSS.
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=babiryeshellah6-bot&show_icons=true&theme=radical&hide_border=true" alt="Babirye's GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=babiryeshellah6-bot&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</div>
+*   🧹 **Clean Code:** Writing semantic HTML and well-organized CSS
 
 ---
 <p align="center">
