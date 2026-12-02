@@ -65,3 +65,19 @@ if ("IntersectionObserver" in window && !prefersReducedMotion) {
 } else {
     targets.forEach((el) => el.classList.add("is-visible"));
 }
+
+const preloader = document.getElementById("preloader");
+
+function hidePreloader() {
+    if (!preloader || preloader.classList.contains("is-hidden")) return;
+    preloader.classList.add("is-hidden");
+    setTimeout(() => {
+        preloader.remove();
+    }, 550);
+}
+
+window.addEventListener("load", () => {
+    setTimeout(hidePreloader, 500);
+});
+
+setTimeout(hidePreloader, 2500);
