@@ -886,13 +886,28 @@ header .navbar {
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .purple-spinner,
-    .loading-dots {
-        animation: none;
-    }
+.loader-progress {
+    width: 210px;
+    height: 5px;
+    margin: 1rem auto 0;
+    border-radius: 999px;
+    background: rgba(237, 233, 254, 0.2);
+    overflow: hidden;
+}
 
-    .preloader {
-        transition: opacity 0.2s ease, visibility 0.2s ease;
+.loader-progress-bar {
+    width: 100%;
+    height: 100%;
+    background: #ddd6fe;
+    transform-origin: left center;
+    animation: fillProgress 3.5s linear forwards;
+}
+
+@keyframes fillProgress {
+    from {
+        transform: scaleX(0);
+    }
+    to {
+        transform: scaleX(1);
     }
 }
