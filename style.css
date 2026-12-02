@@ -725,22 +725,21 @@ main {
   box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
-/* TECHNOLOGY SKILL ICONS */
 
 .skill-card {
     background: #ffffff;
-    padding: 28px 22px;
-    border-radius: 16px;
+    padding: 20px 20px;
+    border-radius: 12px;
     border: 1px solid #eee9f3;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .skill-card img {
-    width: 48px;
-    height: 48px;
+    width: 32px;
+    height: 32px;
     object-fit: contain;
     display: block;
-    margin-bottom: 18px;
+    margin-bottom: 12px;
 }
 
 .skill-card:hover {
