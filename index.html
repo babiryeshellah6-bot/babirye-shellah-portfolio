@@ -171,4 +171,93 @@
                     <div class="project-number">01 / PERSONAL WEBSITE</div>
                     <h3>Personal Portfolio</h3>
                     <p>
-                        Designed and built a responsive personal portfolio from scratch to showcase my Computer Science journey,
+                        Designed and built a responsive personal portfolio from scratch to showcase my Computer Science journey, technical skills, and web projects. Implemented clean section navigation, interactive UI states, and mobile-friendly layouts deployed via GitHub Pages.
+                    </p>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                    <a href="https://babiryeshellah6-bot.github.io/babirye-shellah-portfolio/" target="_blank" rel="noopener noreferrer" class="project-link">View project ↗</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-preview taco-preview">
+                    <div class="taco-brand">🌮 TACO SHOP</div>
+                    <div class="taco-content">
+                        <small>FRESH. TASTY. DELICIOUS.</small>
+                        <h3>It's Taco<br>Time!</h3>
+                        <span>GOOD FOOD, GOOD MOOD.</span>
+                    </div>
+                    <div class="taco-circle">TACO<br>LOVE</div>
+                </div>
+
+                <div class="project-info">
+                    <div class="project-number">02 / FOOD WEBSITE</div>
+                    <h3>Taco Shop</h3>
+                    <p>
+                        Built a multi-section promotional website for a local taco shop to practice semantic HTML structure and modern CSS layout techniques. Focused on visual hierarchy, bold typography, custom hero banners, and responsive spacing across screen sizes.
+                    </p>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span>
+                    </div>
+                    <a href="https://babiryeshellah6-bot.github.io/taco-shop-project/" target="_blank" rel="noopener noreferrer" class="project-link">View project ↗</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+        <h2>Let's create something <span>great.</span></h2>
+        <p>
+            I'm always open to connecting, learning and sharing ideas.
+            Feel free to reach out!
+        </p>
+
+        <p class="contact-email">
+            Email: <a href="mailto:babiryeshellah6@gmail.com">babiryeshellah6@gmail.com</a>
+        </p>
+
+        <div class="contact-actions">
+            <a href="mailto:babiryeshellah6@gmail.com" class="primary-button">
+                Say hello ↗
+            </a>
+            <button type="button" class="secondary-button" id="copyEmailBtn">
+                Copy email
+            </button>
+        </div>
+
+        <div class="github-link">
+            <a href="https://github.com/babiryeshellah6-bot"
+                target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+            </a>
+            <a href="https://www.instagram.com/babirye.shellah/"
+                target="_blank" rel="noopener noreferrer">
+                Instagram ↗
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <a href="#home" class="logo">babirye.shellah<span>.</span></a>
+        <p>Designed &amp; built with love, curiosity and code.</p>
+        <p>© <span id="year"></span> Babirye Shellah. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const copyBtn = document.getElementById("copyEmailBtn");
+        if (copyBtn) {
+            copyBtn.addEventListener("click", () => {
+                navigator.clipboard.writeText("babiryeshellah6@gmail.com");
+                copyBtn.textContent = "Copied!";
+                setTimeout(() => {
+                    copyBtn.textContent = "Copy email";
+                }, 2000);
+            });
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
